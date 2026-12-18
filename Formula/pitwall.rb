@@ -3,28 +3,28 @@
 class Pitwall < Formula
   desc "Live plan pane beside a Claude Code, Kimi Code or pi session"
   homepage "https://github.com/naorlov/pitwall"
-  version "0.4.27"
+  version "0.4.28"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/naorlov/pitwall/releases/download/v0.4.27/pitwall_0.4.27_darwin_arm64.tar.gz"
-      sha256 "908d1e6194a27f2641ab71c93207a4e6c630a85463b8a3f92e41b074f919f902"
+      url "https://github.com/naorlov/pitwall/releases/download/v0.4.28/pitwall_0.4.28_darwin_arm64.tar.gz"
+      sha256 "53c3d79814de0e56e646db6ac658bc5d8e9c6fc25e6a9f84952ac9e962cee02b"
     end
     on_intel do
-      url "https://github.com/naorlov/pitwall/releases/download/v0.4.27/pitwall_0.4.27_darwin_amd64.tar.gz"
-      sha256 "6ee07340c981143e6c9579f9bd27b99a96d691093ed5b9b20a49ff39f24ad789"
+      url "https://github.com/naorlov/pitwall/releases/download/v0.4.28/pitwall_0.4.28_darwin_amd64.tar.gz"
+      sha256 "4267a1bb694ff06c89fa9fbeab63078fae46babb641fecfb84d287952077daff"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/naorlov/pitwall/releases/download/v0.4.27/pitwall_0.4.27_linux_arm64.tar.gz"
-      sha256 "06511672ce65c872e01cb6946489e7b316dd9389570a676cd214d64149d6147b"
+      url "https://github.com/naorlov/pitwall/releases/download/v0.4.28/pitwall_0.4.28_linux_arm64.tar.gz"
+      sha256 "6cfe828ee1d9feee5eb11596417e80ac64127c998d9acebcf00fe8872d7364ce"
     end
     on_intel do
-      url "https://github.com/naorlov/pitwall/releases/download/v0.4.27/pitwall_0.4.27_linux_amd64.tar.gz"
-      sha256 "a2b23785ecd9e9893342f7064ae3279618894957fd0fcb9f970da927c089cee6"
+      url "https://github.com/naorlov/pitwall/releases/download/v0.4.28/pitwall_0.4.28_linux_amd64.tar.gz"
+      sha256 "9e2701d0bd8fc18c6cab7830cc740a6648f3d7740f0ca6c16b607c741e76ed0f"
     end
   end
 
